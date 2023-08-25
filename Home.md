@@ -8,8 +8,7 @@ sistema de gerenciamento de uma empresa aérea
 + Wagner Vasconcelos Dias
 
 ## Gerenciamentos
-
-oi
-
-# o \eureglkrd
-### ola
++ Funcionários
++ Aeronaves
++ Passageiros
++ Vôos
