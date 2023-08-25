@@ -6,3 +6,7 @@ sistema de gerenciamento de uma empresa aérea
 + Diogo Sousa Ferreira
 + Lemuel Santana de Morais
 + Wagner Vasconcelos Dias
+
+## Gerenciamentos
+
+oi
