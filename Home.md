@@ -11,4 +11,4 @@ sistema de gerenciamento de uma empresa aérea
 + Funcionários
 + Aeronaves
 + Passageiros
-+ Vôos
++ Voos
