@@ -1,7 +1,7 @@
 sistema de gerenciamento de uma empresa aérea
 ## Tabela de conteúdo
 
-+ [Visão de negócio](https://github.com/Takimiro/APS/wiki/Vis%C3%A3o-de-Neg%C3%B3cio-do-Projeto)
++ [Visão de negócio](https://github.com/larissatx11/Projeto-de-Software-APS.wiki.git)
 + [Glossário](https://github.com/Takimiro/APS/wiki/Gloss%C3%A1rio)
 + [Cronograma](https://github.com/Takimiro/APS/wiki/Cronograma)
 + [Envolvidos](https://github.com/Takimiro/APS/wiki/Apresenta%C3%A7%C3%A3o)
