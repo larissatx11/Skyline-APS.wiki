@@ -10,13 +10,6 @@ sistema de gerenciamento de uma empresa aérea
 + [Modelo de Domínio e Diagramas de Sequências](link)
 + [Diagramas de Interação](link)
 
-## Equipe
-
-+ Ana Carolina Martins Soares
-+ Ana Larissa Teixeira Dantas
-+ Diogo Sousa Ferreira
-+ Lemuel Santana de Morais
-+ Wagner Vasconcelos Dias
 
 ## Gerenciamentos
 + Funcionários
