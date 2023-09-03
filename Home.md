@@ -1,7 +1,7 @@
 sistema de gerenciamento de uma empresa aérea
 ## Tabela de conteúdo
 
-+ [Visão de negócio](link)
++ [Visão de negócio](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Vis%C3%A3o-de-neg%C3%B3cio#vis%C3%A3o-geral-do-projeto)
 + [Glossário](link)
 + [Cronograma](link)
 + [Envolvidos](link)
