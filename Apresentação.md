@@ -1,19 +1,18 @@
 ## Equipe
 
-+ Ana Carolina Martins Soares
 + Ana Larissa Teixeira Dantas
 + Diogo Sousa Ferreira
 + Lemuel Santana de Morais
 + Wagner Vasconcelos Dias
 
-
-Gerente de TI e Sistemas:
-
+### Ana Carolina Martins Soares
++ Gerente de TI e Sistemas:
 Responsável por supervisionar o desenvolvimento, implementação e manutenção do sistema de gerenciamento.
 Coordena a equipe de desenvolvimento de software.
 Garante que o sistema seja seguro, escalável e eficiente.
 Monitora a conformidade com as regulamentações de segurança de TI.
 Relata ao CEO da AeroBrasil Connect.
+
 Gerente de Operações de Voo:
 
 Encarregado de coordenar as operações de voo, incluindo programação, tripulação e manutenção de aeronaves.
