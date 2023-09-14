@@ -5,7 +5,7 @@ Sistema de gerenciamento de uma empresa aérea
 + [Glossário](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Gloss%C3%A1rio#gloss%C3%A1rio-do-projeto)
 + [Cronograma](link)
 + [Envolvidos](link)
-+ [Lista de Riscos](link)
++ [Lista de Riscos](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Lista-de-riscos)
 + [Casos de Uso](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Casos-de-Uso#casos-de-uso-completos)
 + [Modelo de Domínio e Diagramas de Sequências](link)
 + [Diagramas de Interação](link)
