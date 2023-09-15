@@ -1,5 +1,3 @@
-
-
 ## Riscos de projeto
 + Orçamento Insuficiente: Um orçamento inadequado pode levar a problemas de financiamento e dificuldades durante a implementação.
 + Falta de Experiência da Equipe: Se a equipe de desenvolvimento não tiver experiência em sistemas de gerenciamento de companhias aéreas, isso pode resultar em problemas técnicos.
