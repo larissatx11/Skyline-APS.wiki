@@ -38,3 +38,10 @@ Sistema de gerenciamento de uma empresa aérea
    - Manuseio de bagagens extraviadas.
    - Gestão de sistemas de transporte de bagagens nos aeroportos.
 
+### Equipe
++ Ana Carolina Martins Soares
++ Ana Larissa Teixeira Dantas
++ Diogo Sousa Ferreira
++ Lemuel Santana de Morais
++ Wagner Vasconcelos Dias
+
