@@ -1,4 +1,4 @@
-# Lista de riscos
+
 
 ## Riscos de projeto
 + Orçamento Insuficiente: Um orçamento inadequado pode levar a problemas de financiamento e dificuldades durante a implementação.
