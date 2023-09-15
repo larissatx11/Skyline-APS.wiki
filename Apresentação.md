@@ -1,4 +1,4 @@
-## Equipe
+# Equipe
 
 ### Ana Carolina Martins Soares
 + Gerente de TI e Sistemas:
