@@ -3,12 +3,11 @@ Sistema de gerenciamento de uma empresa aérea
 
 + [Visão de negócio](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Vis%C3%A3o-de-neg%C3%B3cio)
 + [Glossário](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Gloss%C3%A1rio)
-+ [Cronograma](link)
 + [Envolvidos](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Apresenta%C3%A7%C3%A3o)
 + [Lista de Riscos](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Lista-de-riscos)
 + [Casos de Uso](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Casos-de-Uso#casos-de-uso-completos)
-+ [Modelo de Domínio e Diagramas de Sequências](link)
-+ [Diagramas de Interação](link)
+
+
 
 
 ## Gerenciamentos
