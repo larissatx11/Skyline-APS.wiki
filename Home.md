@@ -16,12 +16,10 @@ Sistema de gerenciamento de uma empresa aérea
    - Escala de trabalho da tripulação.
    - Gestão de tripulantes (pilotos, comissários de bordo, técnicos).
    - Treinamento e qualificação da tripulação.
-   - Gerenciamento de folgas e licenças.
 
 2. **Gestão de Aeronaves:**
    - Manutenção de aeronaves.
    - Programação de manutenção.
-   - Rastreamento de peças sobressalentes.
    - Controle de qualidade.
 
 3. **Gestão de Passageiros**
@@ -40,10 +38,4 @@ Sistema de gerenciamento de uma empresa aérea
    - Rastreamento de bagagens.
    - Manuseio de bagagens extraviadas.
    - Gestão de sistemas de transporte de bagagens nos aeroportos.
-
-6. **Reservas e Ticketing**
-   - Reservas de passagens aéreas.
-   - Emissão de bilhetes.
-   - Gestão de assentos.
-   - Precificação dinâmica.
 
