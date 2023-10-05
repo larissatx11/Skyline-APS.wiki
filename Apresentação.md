@@ -44,3 +44,4 @@
 ## Cliente
 Uma companhia aérea internacional recém-chegada ao Brasil, trazendo uma nova visão de viagens aéreas para os passageiros brasileiros. Nossa missão é oferecer uma experiência de viagem segura, eficiente e confortável, conectando o Brasil ao mundo e proporcionando aos nossos passageiros voos excepcionais, serviços de alta qualidade e tarifas acessíveis.
 ## Usuário
+Funcionários da empresa aérea que utiliza nossos recursos
