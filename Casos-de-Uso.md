@@ -22,5 +22,5 @@
 
 * ## Manutenção de Aeronaves:
 
-      * Ator Primário: Equipe de Manutenção
-      * Descrição: A equipe de manutenção registra atividades de manutenção programadas e não programadas, solicita peças de reposição e verifica a aeronave antes de cada voo.
+     * Ator Primário: Equipe de Manutenção
+     * Descrição: A equipe de manutenção registra atividades de manutenção programadas e não programadas, solicita peças de reposição e verifica a aeronave antes de cada voo.
