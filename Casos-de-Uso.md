@@ -79,21 +79,6 @@
       + **Fluxos Alternativos:**
         +Se o passageiro não conseguir concluir o check-in no balcão ou local de autoatendimento, o atendente da companhia aérea poderá ajudar a resolver qualquer problema, como problemas de documentação ou reservas.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
  + # Casos de Uso Resumidos 
    * ## Planejamento de Rotas
 
@@ -126,14 +111,8 @@
         **Resumo:** O gerente de voos abre a seção de "Inspecionar aeronave" do sistema de gerenciamento do aeroporto. Após inspeção da aeronave pelos engenheiros e técnicos aéreos, ele insere o número de identificação da aeronave e os resultados da operação e clica no botão "Enviar". O aplicativo gera um relatório de controle de qualidade para a aeronave inspecionada. Esse relatório é enviado por e-mail para o departamento de manutenção.
 
 
-
-
-
-
-
-
 # Casos de Uso Informais
-* ## Agendamento de Voos (Informal)
+* ## Agendamento de Voos 
 
      **Ator Principal:** Agente de Reservas
 
@@ -181,7 +160,7 @@
 - Se o operador da companhia aérea tentar agendar um voo em uma aeronave que já está programada para manutenção, o sistema deve exibir uma mensagem de erro e impedir a programação do voo até que a manutenção seja concluída.
 - Se o operador tentar remover uma aeronave que já possui voos programados, o sistema deve exibir uma mensagem de aviso e permitir que o operador reagende os voos em outra aeronave antes de remover a aeronave da frota.
 
-## Caso de Uso: Alocação de Aeronaves para Voos
+## Alocação de Aeronaves para Voos
 
  **Ator Principal:** Gerente de Operações de Voo
 
@@ -204,7 +183,7 @@
 - No passo 5, se nenhuma aeronave disponível atender aos critérios do voo, o sistema notifica o Gerente de Operações de Voo.
 - O Gerente de Operações de Voo pode cancelar a alocação de uma aeronave a qualquer momento, e o sistema reverte a alocação.
 
-## Caso de Uso: Manuseio de Bagagem Extraviada
+## Manuseio de Bagagem Extraviada
 
  **Ator Principal**
 Funcionário do Aeroporto
