@@ -113,3 +113,15 @@
 
 * No passo 6, se não houver voos disponíveis para as opções de pesquisa do agente de reservas, o sistema exibe uma mensagem informando a falta de disponibilidade e permite ao agente refinar a pesquisa.
 * Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
+
+
+**Ator Principal:** Gerente da Companhia Aérea
+
+**Objetivo:** Adicionar novas aeronaves à frota da companhia.
+
+**Fluxo:**
+1. O Gerente da Companhia Aérea acessa o sistema.
+2. Ele seleciona a opção "Adicionar Nova Aeronave".
+3. O sistema solicita informações sobre a nova aeronave, como número de série, modelo, capacidade, e data de compra.
+4. O Gerente insere essas informações.
+5. O sistema confirma a adição da nova aeronave à frota.
