@@ -86,6 +86,16 @@
 
      * Resumo: Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
 
+
+
+   * ## Caso de Uso: Cadastrar novos comissários de bordo no sistema
+
+     * ### Ator principal: Gerente de Recursos Humanos
+
+     * Resumo: O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados(como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. O novo funcionário recebe o status "aprovado" no banco de dados. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
+
+
+
 # Casos de Uso Informais
 * ## Caso de Uso: Agendamento de Voos (Informal)
 
@@ -113,13 +123,6 @@
 
 * No passo 6, se não houver voos disponíveis para as opções de pesquisa do agente de reservas, o sistema exibe uma mensagem informando a falta de disponibilidade e permite ao agente refinar a pesquisa.
 * Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
-
-
-
-
-* ## Caso de Uso: Cadastrar novos comissários de bordo no sistema (Informal)
-   * O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados(como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. O novo funcionário recebe o status "aprovado" no banco de dados. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
-
 
 
 ## Caso de Uso: Gerenciar Aeronaves
