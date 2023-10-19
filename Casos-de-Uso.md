@@ -167,3 +167,33 @@
  **Fluxos Alternativos**
 - No passo 5, se nenhuma aeronave disponível atender aos critérios do voo, o sistema notifica o Gerente de Operações de Voo.
 - O Gerente de Operações de Voo pode cancelar a alocação de uma aeronave a qualquer momento, e o sistema reverte a alocação.
+
+# Caso de Uso: Manuseio de Bagagem Extraviada
+
+ **Ator Principal**
+Funcionário do Aeroporto
+
+ **Objetivo**
+Registrar e acompanhar o processo de bagagem extraviada para garantir sua localização e devolução ao passageiro.
+
+ **Fluxo Principal**
+
+1. O funcionário do aeroporto inicia o processo de manuseio de bagagem extraviada.
+
+2. O funcionário registra os detalhes da bagagem, como número de identificação da bagagem, data e horário do voo, descrição da bagagem e informações do passageiro.
+
+3. O sistema de rastreamento de bagagem é consultado para verificar a última localização conhecida da bagagem.
+
+4. O funcionário do aeroporto verifica o registro da bagagem para determinar se ela foi encaminhada incorretamente para outro destino.
+
+5. Se a bagagem for encontrada em outro local, o funcionário inicia o processo de redirecionamento para o destino correto.
+
+6. Caso a bagagem não seja encontrada, o funcionário inicia o processo de busca e localização, que pode incluir a revisão de registros de voos, câmeras de segurança e entrevistas com funcionários da companhia aérea.
+
+7. O funcionário do aeroporto atualiza o registro da bagagem extraviada com as informações mais recentes sobre seu status e localização.
+
+8. Quando a bagagem é localizada, o funcionário organiza sua devolução ao passageiro. Isso pode envolver a entrega no endereço do passageiro, se aplicável.
+
+ **Fluxo Alternativo**
+
+- Se a bagagem não for localizada após uma busca exaustiva, o caso de uso pode ser encerrado, e o passageiro é informado sobre as medidas a serem tomadas para reivindicação de bagagem perdida, como iniciar um processo de reclamação e indenização.
