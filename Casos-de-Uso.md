@@ -27,7 +27,7 @@
 * No passo 6, se não houver voos disponíveis para as opções de pesquisa do agente de reservas, o sistema exibe uma mensagem informando a falta de disponibilidade e permite ao agente refinar a pesquisa.
 * Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
 
-* ## Caso de Uso: Planejamento de Rotas
+* ## Caso de Uso: Planejamento de Rotas (Resumido)
 
 * ### Ator Principal: Controlador de Tráfego Aéreo
 
