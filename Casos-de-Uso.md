@@ -1,5 +1,13 @@
 # Casos de Uso Completos 
 
+# Casos de Uso Resumidos 
+* ## Caso de Uso: Planejamento de Rotas (Resumido)
+
+* ### Ator Principal: Controlador de Tráfego Aéreo
+
+* Resumo: Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
+
+# Casos de Uso Informais
 * ## Caso de Uso: Agendamento de Voos (Informal)
 
 * ### Ator Principal: Agente de Reservas
@@ -26,9 +34,3 @@
 
 * No passo 6, se não houver voos disponíveis para as opções de pesquisa do agente de reservas, o sistema exibe uma mensagem informando a falta de disponibilidade e permite ao agente refinar a pesquisa.
 * Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
-
-* ## Caso de Uso: Planejamento de Rotas (Resumido)
-
-* ### Ator Principal: Controlador de Tráfego Aéreo
-
-* Resumo: Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
