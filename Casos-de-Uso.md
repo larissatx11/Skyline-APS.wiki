@@ -58,11 +58,26 @@
       + **Fluxos Alternativos:**
         + Cancelar a criação ou modificação da escala de trabalho:
 
+    + ### Check-in de Passageiros
+      + **Ator Principal:** Passageiro
+      + **Interessados e Interesses:**
+        + Passageiros: Buscam uma experiência rápida e tranquila. Desejam garantir que estejam corretamente documentados e que sua bagagem seja despachada adequadamente.
+        + Companhias Aéreas: São responsáveis por garantir que o processo de check-in seja eficiente e seguro. Também têm interesse em oferecer serviços de valor agregado, como seleção de assentos e informações sobre upgrades.
+        + Atendentes da Companhia Aérea: São responsáveis por ajudar os passageiros no processo de check-in, garantindo que todos os documentos estejam corretos e que os procedimentos de segurança sejam seguidos.
 
-
-
-
-
+      + **Pré-condições:**
+        + O passageiro possui uma reserva confirmada.
+        + O passageiro possui um bilhete eletrônico ou impresso.
+      + **Garantia de Sucesso:** O passageiro confirmar a passagem e estar apto a embarcar.
+      + **Cenário de Sucesso Principal:**
+        + O passageiro chega ao aeroporto no horário especificado para o voo e se dirige ao balcão de check-in ou local de autoatendimento.
+        + O sistema de reservas verifica a reserva do passageiro e solicita as informações necessárias, como o nome, número do bilhete e informações do passaporte.
+        + O passageiro fornece as informações solicitadas, que podem incluir a seleção de assento, informações sobre bagagem despachada e informações de contato.
+        + O sistema de reservas verifica a elegibilidade do passageiro para o check-in online e emite os cartões de embarque.
+        + O passageiro recebe os cartões de embarque e, se aplicável, os tíquetes de bagagem.
+        + O passageiro segue para a segurança e, em seguida, para a área de embarque.
+      + **Fluxos Alternativos:**
+        +Se o passageiro não conseguir concluir o check-in no balcão ou local de autoatendimento, o atendente da companhia aérea poderá ajudar a resolver qualquer problema, como problemas de documentação ou reservas.
 
 
 
