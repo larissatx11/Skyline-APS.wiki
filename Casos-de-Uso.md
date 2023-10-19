@@ -103,6 +103,16 @@
 
 
 
+
+   * ## Gerenciar o controle de qualidade de aeronaves
+
+       * ### Ator principal: Gerente de voos
+
+       * Resumo: O gerente de voos abre a seção de "Inspecionar aeronave" do sistema de gerenciamento do aeroporto. Após inspeção da aeronave pelos engenheiros e técnicos aéreos, ele insere o número de identificação da aeronave e os resultados da operação e clica no botão "Enviar". O aplicativo gera um relatório de controle de qualidade para a aeronave inspecionada. Esse relatório é enviado por e-mail para o departamento de manutenção.
+
+
+
+
 # Casos de Uso Informais
 * ## Caso de Uso: Agendamento de Voos (Informal)
 
