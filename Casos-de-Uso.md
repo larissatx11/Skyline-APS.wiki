@@ -168,7 +168,7 @@
 - No passo 5, se nenhuma aeronave disponível atender aos critérios do voo, o sistema notifica o Gerente de Operações de Voo.
 - O Gerente de Operações de Voo pode cancelar a alocação de uma aeronave a qualquer momento, e o sistema reverte a alocação.
 
-# Caso de Uso: Manuseio de Bagagem Extraviada
+## Caso de Uso: Manuseio de Bagagem Extraviada
 
  **Ator Principal**
 Funcionário do Aeroporto
