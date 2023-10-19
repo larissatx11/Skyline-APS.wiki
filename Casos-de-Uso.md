@@ -1,26 +1,28 @@
 # Casos de Uso Completos 
-     
-* ## Programação de Voos:
 
-     * Ator Principal: Gerente de Operações
-     * Descrição: Os gerentes de operações planejam a programação de voos, alocam aeronaves, definem rotas e horários, e ajustam a programação conforme necessário
+* ## Caso de Uso: Agendamento de Voos
 
-* ## Reserva de Passagem Aérea:
+* ### Ator Principal: Agente de Reservas
 
-     * Ator Principal: Passageiro   
-     * Descrição: O passageiro reserva um voo, escolhe os dados, horário e classe de serviço desejados, e fornece informações pessoais. O sistema confirma a reserva e emite um bilhete.
+     * Resumo: Este caso de uso descreve como um agente de reservas pode agendar voos para passageiros em um sistema de gerenciamento aéreo. Ele permite que o agente de reservas verifique a disponibilidade de voos, escolha as opções apropriadas e finalize a reserva para um passageiro.
 
-* ## Gerenciamento de Tripulação:
+* ### Fluxo Básico:
 
-     * Ator Principal: Gerente de Tripulação
-     * Descrição: Os gerentes de tripulação criam escalas de trabalho, alocam tripulantes para voos, gerenciam folgas e garantem que a tripulação esteja treinada.
-   
-* ## Gestão de Bagagem:
+* 1. O agente de reservas inicia o sistema de gerenciamento aéreo e faz login na sua conta.
+* 2. O sistema exibe um painel de controle com opções, incluindo "Agendar Voo".
+* 3. O agente de reservas seleciona a opção "Agendar Voo".
+* 4. O sistema exibe um formulário de pesquisa de voos que inclui campos como origem, destino, data de partida, data de retorno e número de passageiros.
+* 5. O agente de reservas preenche os campos do formulário de pesquisa com as informações relevantes.
+* 6. O sistema realiza uma pesquisa e apresenta uma lista de voos disponíveis com detalhes, como horário de partida, horário de chegada, companhia aérea, preço e disponibilidade de assentos.
+* 7. O agente de reservas revisa as opções de voo e seleciona o voo desejado.
+* 8. O sistema solicita informações do passageiro, incluindo nome, número de passaporte, informações de contato e preferências de assento.
+* 9. O agente de reservas insere as informações do passageiro.
+* 10. O sistema calcula o preço total com base nas seleções do agente de reservas e exibe um resumo da reserva.
+* 11. O agente de reservas confirma a reserva e fornece informações de pagamento.
+* 12. O sistema verifica a disponibilidade de assentos, reserva os assentos selecionados e processa o pagamento usando os detalhes fornecidos.
+* 13. O sistema emite um bilhete eletrônico e envia a confirmação da reserva e os detalhes da viagem para o agente de reservas e o passageiro.
+* 14. O caso de uso é concluído.
+* ### Fluxo Alternativo:
 
-     * Ator Principal: Equipe de Manuseio de Bagagem
-     * Descrição: A equipe de instruções de bagagem rastreia, carrega e descarrega bagagens, realiza verificações de segurança e lida com bagagens extraviadas.
-
-* ## Manutenção de Aeronaves:
-
-     * Ator Primário: Equipe de Manutenção
-     * Descrição: A equipe de manutenção registra atividades de manutenção programadas e não programadas, solicita peças de reposição e verifica a aeronave antes de cada voo.
+* No passo 6, se não houver voos disponíveis para as opções de pesquisa do agente de reservas, o sistema exibe uma mensagem informando a falta de disponibilidade e permite ao agente refinar a pesquisa.
+* Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
