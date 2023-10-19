@@ -39,9 +39,44 @@
     + ### Escala de Trabalho da Tripulação
       + **Ator Principal:** Gerente de Operações
       + **Interessados e Interesses:**
-        + Gerente de Operações: criar e gerenciar escalas de trabalho eficientes para a tripulação, garantindo que os voos sejam operados de forma segura. Além disso, ele quer garantir que as tripulações tenham os devidos descansos e revezamentos.
-        + Tripulação (Pilotos e Comissários): A tripulação está interessada em ter escalas de trabalho equilibradas. Eles querem garantir que seus horários estejam em conformidade com as regulamentações trabalhistas e de segurança. Além disso, desejam ter acesso às suas escalas de trabalho com antecedência para fazer planos pessoais. 
+        + Gerente de Operações: criar e gerenciar escalas de trabalho eficientes para a tripulação, de forma segura e garantindo que as tripulações tenham os devidos descansos e revezamentos.
+        + Tripulação (Pilotos e Comissários): A tripulação está interessada em ter escalas de trabalho equilibradas, que seus horários estejam em conformidade com as regulamentações trabalhistas e de segurança e desejam ter acesso às suas escalas de trabalho com antecedência.
+      + **Pré-condições:**
+        + O sistema de gerenciamento da empresa aérea está ativo.
+        + O Gerente de Operações está autenticado no sistema.
       + **Garantia de Sucesso:** A tripulação é escalada corretamente para determinado voo.
+      + **Cenário de Sucesso Principal:**
+        + O Gerente de Operações acessa o sistema de gerenciamento da empresa aérea.
+        + O sistema exibe a lista de tripulações disponíveis, permitindo ao Gerente de Operações selecionar uma tripulação específica para criar ou modificar sua escala de trabalho.
+        + O Gerente de Operações seleciona a tripulação desejada.
+        + O sistema exibe a escala de trabalho atual da tripulação, se houver.
+        + O Gerente de Operações tem a opção de:
+            1. Criar uma nova escala de trabalho, definindo datas, horários de início e término, locais de trabalho, descanso programado e turnos de trabalho.
+            2.  Modificar a escala de trabalho existente, ajustando datas, horários, locais de trabalho, descanso e turnos, se necessário.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
  + # Casos de Uso Resumidos 
    * ## Caso de Uso: Planejamento de Rotas
