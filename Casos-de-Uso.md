@@ -115,6 +115,8 @@
 * Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
 
 
+## Caso de Uso: Adicionar Novas Aeronaves
+
 **Ator Principal:** Gerente da Companhia Aérea
 
 **Objetivo:** Adicionar novas aeronaves à frota da companhia.
