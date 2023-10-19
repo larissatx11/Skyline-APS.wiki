@@ -95,47 +95,47 @@
 
 
  + # Casos de Uso Resumidos 
-   * ## Caso de Uso: Planejamento de Rotas
+   * ## Planejamento de Rotas
 
-     * ### Ator Principal: Controlador de Tráfego Aéreo
+     **Ator Principal**: Controlador de Tráfego Aéreo
 
-     * Resumo: Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
-
-
-
-   * ## Caso de Uso: Cadastrar novos comissários de bordo no sistema
-
-     * ### Ator principal: Gerente de Recursos Humanos
-
-     * Resumo: O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados (como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. O novo funcionário recebe o status "aprovado" no banco de dados. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
+     **Resumo:** Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
 
 
-   * ## Caso de Uso: Agendar manutenção de aeronave
 
-       * ### Ator principal: Gerente de operações de voo
+   * ## Cadastrar novos comissários de bordo no sistema
 
-       * Resumo: A gerência de operações de voos acessa a seção de manutenção do sistema de gerenciamento de aeroporto e insere os dados da manutenção em um formulário. São inseridos dados como tipo de manutenção, data e hora, local da manutenção e equipe responsável. O botão Agendar é acionado e o sistema grava todas as informações do novo agendamento, que passa a ser exibido na lista de manutenções agendadas. Caso haja uma tentativa de agendar uma manutenção para uma aeronave que já está agendada para manutenção, o aplicativo exibirá uma mensagem de erro.
+     **Ator principal:** Gerente de Recursos Humanos
+
+     **Resumo:** O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados (como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. O novo funcionário recebe o status "aprovado" no banco de dados. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
+
+
+   * ## Agendar manutenção de aeronave
+
+       **Ator principal:** Gerente de operações de voo
+
+       **Resumo:** A gerência de operações de voos acessa a seção de manutenção do sistema de gerenciamento de aeroporto e insere os dados da manutenção em um formulário. São inseridos dados como tipo de manutenção, data e hora, local da manutenção e equipe responsável. O botão Agendar é acionado e o sistema grava todas as informações do novo agendamento, que passa a ser exibido na lista de manutenções agendadas. Caso haja uma tentativa de agendar uma manutenção para uma aeronave que já está agendada para manutenção, o aplicativo exibirá uma mensagem de erro.
 
 
 
 
    * ## Gerenciar o controle de qualidade de aeronaves
 
-       * ### Ator principal: Gerente de voos
+        **Ator principal:** Gerente de voos
 
-       * Resumo: O gerente de voos abre a seção de "Inspecionar aeronave" do sistema de gerenciamento do aeroporto. Após inspeção da aeronave pelos engenheiros e técnicos aéreos, ele insere o número de identificação da aeronave e os resultados da operação e clica no botão "Enviar". O aplicativo gera um relatório de controle de qualidade para a aeronave inspecionada. Esse relatório é enviado por e-mail para o departamento de manutenção.
+        **Resumo:** O gerente de voos abre a seção de "Inspecionar aeronave" do sistema de gerenciamento do aeroporto. Após inspeção da aeronave pelos engenheiros e técnicos aéreos, ele insere o número de identificação da aeronave e os resultados da operação e clica no botão "Enviar". O aplicativo gera um relatório de controle de qualidade para a aeronave inspecionada. Esse relatório é enviado por e-mail para o departamento de manutenção.
 
 
 
 
 # Casos de Uso Informais
-* ## Caso de Uso: Agendamento de Voos (Informal)
+* ## Agendamento de Voos (Informal)
 
-* ### Ator Principal: Agente de Reservas
+     **Ator Principal:** Agente de Reservas
 
-     * Resumo: Este caso de uso descreve como um agente de reservas pode agendar voos para passageiros em um sistema de gerenciamento aéreo. Ele permite que o agente de reservas verifique a disponibilidade de voos, escolha as opções apropriadas e finalize a reserva para um passageiro.
+     **Resumo:** Este caso de uso descreve como um agente de reservas pode agendar voos para passageiros em um sistema de gerenciamento aéreo. Ele permite que o agente de reservas verifique a disponibilidade de voos, escolha as opções apropriadas e finalize a reserva para um passageiro.
 
-* ### Fluxo Básico:
+ **Fluxo Básico:**
 
 * 1. O agente de reservas inicia o sistema de gerenciamento aéreo e faz login na sua conta.
 * 2. O sistema exibe um painel de controle com opções, incluindo "Agendar Voo".
@@ -151,13 +151,10 @@
 * 12. O sistema verifica a disponibilidade de assentos, reserva os assentos selecionados e processa o pagamento usando os detalhes fornecidos.
 * 13. O sistema emite um bilhete eletrônico e envia a confirmação da reserva e os detalhes da viagem para o agente de reservas e o passageiro.
 * 14. O caso de uso é concluído.
-* ### Fluxo Alternativo:
-
+ **Fluxo Alternativo:**
 * No passo 6, se não houver voos disponíveis para as opções de pesquisa do agente de reservas, o sistema exibe uma mensagem informando a falta de disponibilidade e permite ao agente refinar a pesquisa.
-* Este caso de uso resumido descreve o processo de agendamento de voos no sistema de gerenciamento aéreo, permitindo que o agente de reservas pesquise, selecione e finalize as reservas de voos para os passageiros.
 
-
-## Caso de Uso: Gerenciar Aeronaves
+## Gerenciar Aeronaves
 
 **Ator Principal:** Operador da companhia aérea
 
