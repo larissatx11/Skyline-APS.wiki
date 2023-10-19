@@ -36,9 +36,12 @@
         +  Se as informações fornecidas forem inválidas ou a bagagem não estiver registrada no sistema, o sistema notifica o agente, que auxilia o passageiro a resolver o problema.
 
 
-
-
-
+    + ### Escala de Trabalho da Tripulação
+      + **Ator Principal:** Gerente de Operações
+      + **Interessados e Interesses:**
+        + Gerente de Operações: criar e gerenciar escalas de trabalho eficientes para a tripulação, garantindo que os voos sejam operados de forma segura. Além disso, ele quer garantir que as tripulações tenham os devidos descansos e revezamentos.
+        + Tripulação (Pilotos e Comissários): A tripulação está interessada em ter escalas de trabalho equilibradas. Eles querem garantir que seus horários estejam em conformidade com as regulamentações trabalhistas e de segurança. Além disso, desejam ter acesso às suas escalas de trabalho com antecedência para fazer planos pessoais. 
+      + **Garantia de Sucesso:** A tripulação é escalada corretamente para determinado voo.
 
  + # Casos de Uso Resumidos 
    * ## Caso de Uso: Planejamento de Rotas
