@@ -1,6 +1,6 @@
 # Casos de Uso Completos 
 
-* ## Caso de Uso: Agendamento de Voos
+* ## Caso de Uso: Agendamento de Voos (Informal)
 
 * ### Ator Principal: Agente de Reservas
 
