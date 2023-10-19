@@ -128,10 +128,6 @@
 
 **Objetivo:** Permitir que o operador da companhia aérea gerencie eficazmente a frota de aeronaves.
 
-**Pré-condições:**
-1. O operador da companhia aérea está autenticado no sistema.
-2. A frota de aeronaves da companhia já está cadastrada no sistema.
-
 **Fluxo Básico:**
 1. O operador da companhia aérea acessa o sistema de gestão de aeronaves.
 2. O sistema exibe uma lista das aeronaves disponíveis na frota da companhia.
@@ -145,29 +141,20 @@
    e. Remover aeronaves da frota da companhia, se necessário.
 6. O sistema registra todas as ações realizadas.
 
-**Pós-condições:**
-1. As informações da frota de aeronaves são atualizadas conforme as ações do operador.
-2. Os registros de manutenção, programações de voos e outras atividades relacionadas a cada aeronave são mantidos no sistema.
-
 **Fluxos Alternativos:**
 - Se o operador da companhia aérea tentar agendar um voo em uma aeronave que já está programada para manutenção, o sistema deve exibir uma mensagem de erro e impedir a programação do voo até que a manutenção seja concluída.
 - Se o operador tentar remover uma aeronave que já possui voos programados, o sistema deve exibir uma mensagem de aviso e permitir que o operador reagende os voos em outra aeronave antes de remover a aeronave da frota.
 
 ## Caso de Uso: Alocação de Aeronaves para Voos
 
-**Ator Principal:** Gerente de Operações de Voo
+ **Ator Principal:** Gerente de Operações de Voo
 
-### Resumo
+   **Resumo** 
 
-Este caso de uso descreve o processo de alocação de aeronaves para voos em uma companhia aérea. O sistema é utilizado pelo Gerente de Operações de Voo para atribuir aeronaves a voos com base na disponibilidade, capacidade e outros critérios operacionais.
+ Este caso de uso descreve o processo de alocação de aeronaves para voos em uma companhia aérea. O sistema é utilizado pelo Gerente de Operações de Voo 
+ para atribuir aeronaves a voos com base na disponibilidade, capacidade e outros critérios operacionais.
 
-### Pré-condições
-
-- O sistema está operacional.
-- As informações sobre a disponibilidade de aeronaves e os detalhes dos voos estão atualizadas no sistema.
-
-### Fluxo Básico
-
+** Fluxo Básico **
 1. O Gerente de Operações de Voo acessa o sistema de alocação de aeronaves.
 2. O sistema exibe uma lista de voos agendados e aeronaves disponíveis.
 3. O Gerente de Operações de Voo seleciona um voo da lista.
@@ -177,13 +164,6 @@ Este caso de uso descreve o processo de alocação de aeronaves para voos em uma
 7. O sistema atualiza automaticamente a programação de manutenção da aeronave, se necessário.
 8. O Gerente de Operações de Voo repete o processo para os outros voos programados, se houver.
 
-### Pós-condições
-
-- As aeronaves estão alocadas para os voos de acordo com os critérios operacionais.
-- Os registros de alocação são armazenados no sistema.
-- A programação de manutenção é atualizada conforme necessário.
-
-### Fluxos Alternativos
-
+ **Fluxos Alternativos**
 - No passo 5, se nenhuma aeronave disponível atender aos critérios do voo, o sistema notifica o Gerente de Operações de Voo.
 - O Gerente de Operações de Voo pode cancelar a alocação de uma aeronave a qualquer momento, e o sistema reverte a alocação.
