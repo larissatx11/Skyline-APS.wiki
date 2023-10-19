@@ -24,7 +24,7 @@
        + Agente de Atendimento: deseja rastrear a bagagem de um passageiro em nome do mesmo.
        + Companhia Aérea: deseja fornecer um serviço de rastreamento de bagagem eficiente.       + 
        + Pré-Condições: O passageiro forneceu as informações necessárias para rastreamento.
-     + **Garantia de Sucesso (Pós-Condições):** O agente de atendimento obtém informações atualizadas sobre o status e a localização da bagagem do passageiro.
+     + **Garantia de Sucesso:** O agente de atendimento obtém informações atualizadas sobre o status e a localização da bagagem do passageiro.
      + **Cenário de Sucesso Principal:**
        + O agente de atendimento inicia o processo de rastreamento de bagagem.
        + O sistema solicita as informações necessárias para rastreamento, como o número do bilhete de embarque ou número de registro da bagagem.
