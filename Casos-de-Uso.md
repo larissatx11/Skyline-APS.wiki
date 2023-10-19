@@ -1,11 +1,51 @@
-# Casos de Uso Completos 
+ + # Casos de Uso Completos 
 
-# Casos de Uso Resumidos 
-* ## Caso de Uso: Planejamento de Rotas (Resumido)
+   + ### Emissão de Cartões de Embarque
+        + **Ator Principal:** Agente de Atendimento
+        + **Interessados e Interesses:**
+          + Agente de Atendimento: deseja emitir cartões de embarque para passageiros.
+          + Passageiro: deseja receber um cartão de embarque para seu voo.
+          + Pré-Condições: O passageiro está registrado em um voo e está presente no aeroporto.
+        + **Garantia de Sucesso:** O passageiro recebe um cartão de embarque válido.
+        + **Cenário de Sucesso Principal:**
+           + O agente de atendimento inicia o processo de emissão do cartão de embarque.
+           + O agente solicita ao passageiro as informações necessárias, como número de reserva ou bilhete de embarque.
+           + O sistema verifica a reserva e o status do passageiro.
+           + O agente emite o cartão de embarque com detalhes do voo, horário de partida, porta de embarque e assento.
+           + O agente entrega o cartão de embarque ao passageiro.
+           + O passageiro procede para o controle de segurança e o portão de embarque.
+        + **Fluxos Alternativos:**
+          +  Se o passageiro não estiver registrado no voo ou houver problemas com a reserva, o sistema notifica o agente, que auxilia o passageiro a resolver o problema.
 
-* ### Ator Principal: Controlador de Tráfego Aéreo
 
-* Resumo: Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
+   + ### Rastrear Bagagem
+     + **Ator Principal:** Agente de Atendimento
+     + **Interessados e Interesses:**
+       + Agente de Atendimento: deseja rastrear a bagagem de um passageiro em nome do mesmo.
+       + Companhia Aérea: deseja fornecer um serviço de rastreamento de bagagem eficiente.       + 
+       + Pré-Condições: O passageiro forneceu as informações necessárias para rastreamento.
+     + **Garantia de Sucesso (Pós-Condições):** O agente de atendimento obtém informações atualizadas sobre o status e a localização da bagagem do passageiro.
+     + **Cenário de Sucesso Principal:**
+       + O agente de atendimento inicia o processo de rastreamento de bagagem.
+       + O sistema solicita as informações necessárias para rastreamento, como o número do bilhete de embarque ou número de registro da bagagem.
+       + O agente fornece as informações do passageiro.
+       + O sistema verifica as informações fornecidas e o status da bagagem.
+       + O sistema exibe informações atualizadas sobre o status e a localização da bagagem do passageiro.
+       + O agente de atendimento comunica as informações ao passageiro.
+     + **Fluxos Alternativos:**
+        +  Se as informações fornecidas forem inválidas ou a bagagem não estiver registrada no sistema, o sistema notifica o agente, que auxilia o passageiro a resolver o problema.
+
+
+
+
+
+
+ + # Casos de Uso Resumidos 
+   * ## Caso de Uso: Planejamento de Rotas
+
+     * ### Ator Principal: Controlador de Tráfego Aéreo
+
+     * Resumo: Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
 
 # Casos de Uso Informais
 * ## Caso de Uso: Agendamento de Voos (Informal)
