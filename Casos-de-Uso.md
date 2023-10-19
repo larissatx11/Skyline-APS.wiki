@@ -5,7 +5,7 @@
         + **Interessados e Interesses:**
           + Agente de Atendimento: deseja emitir cartões de embarque para passageiros.
           + Passageiro: deseja receber um cartão de embarque para seu voo.
-          + Pré-Condições: O passageiro está registrado em um voo e estar presente no aeroporto.
+        + **Pré-Condições:** O passageiro está registrado em um voo e estar presente no aeroporto.
         + **Garantia de Sucesso:** O passageiro recebe um cartão de embarque válido.
         + **Cenário de Sucesso Principal:**
            + O agente de atendimento inicia o processo de emissão do cartão de embarque.
@@ -22,8 +22,8 @@
      + **Ator Principal:** Agente de Atendimento
      + **Interessados e Interesses:**
        + Agente de Atendimento: deseja rastrear a bagagem de um passageiro em nome do mesmo.
-       + Companhia Aérea: deseja fornecer um serviço de rastreamento de bagagem eficiente.       + 
-       + Pré-Condições: O passageiro forneceu as informações necessárias para rastreamento.
+       + Companhia Aérea: deseja fornecer um serviço de rastreamento de bagagem eficiente.       
+     + **Pré-Condições:** O passageiro forneceu as informações necessárias para rastreamento.
      + **Garantia de Sucesso:** O agente de atendimento obtém informações atualizadas sobre o status e a localização da bagagem do passageiro.
      + **Cenário de Sucesso Principal:**
        + O agente de atendimento inicia o processo de rastreamento de bagagem.
