@@ -120,15 +120,37 @@
 * ## Caso de Uso: Cadastrar novos comissários de bordo no sistema (Informal)
    * O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados(como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
 
-## Caso de Uso: Adicionar Novas Aeronaves
 
-**Ator Principal:** Gerente da Companhia Aérea
 
-**Objetivo:** Adicionar novas aeronaves à frota da companhia.
+## Caso de Uso: Gerenciar Aeronaves
 
-**Fluxo:**
-1. O Gerente da Companhia Aérea acessa o sistema.
-2. Ele seleciona a opção "Adicionar Nova Aeronave".
-3. O sistema solicita informações sobre a nova aeronave, como número de série, modelo, capacidade, e data de compra.
-4. O Gerente insere essas informações.
-5. O sistema confirma a adição da nova aeronave à frota.
+**Ator Principal:** Operador da companhia aérea
+
+**Objetivo:** Permitir que o operador da companhia aérea gerencie eficazmente a frota de aeronaves.
+
+**Pré-condições:**
+1. O operador da companhia aérea está autenticado no sistema.
+2. A frota de aeronaves da companhia já está cadastrada no sistema.
+
+**Fluxo Básico:**
+1. O operador da companhia aérea acessa o sistema de gestão de aeronaves.
+2. O sistema exibe uma lista das aeronaves disponíveis na frota da companhia.
+3. O operador pode selecionar uma aeronave na lista.
+4. O sistema exibe informações detalhadas sobre a aeronave selecionada, incluindo número de série, modelo, capacidade, manutenção recente e histórico de voos.
+5. O operador pode realizar as seguintes ações:
+   a. Adicionar uma nova aeronave à frota, fornecendo os detalhes necessários.
+   b. Atualizar informações de uma aeronave existente, como manutenção ou capacidade.
+   c. Programar manutenções preventivas ou reparos para uma aeronave.
+   d. Agendar voos específicos para uma aeronave.
+   e. Remover aeronaves da frota da companhia, se necessário.
+6. O sistema registra todas as ações realizadas.
+
+**Pós-condições:**
+1. As informações da frota de aeronaves são atualizadas conforme as ações do operador.
+2. Os registros de manutenção, programações de voos e outras atividades relacionadas a cada aeronave são mantidos no sistema.
+
+**Fluxos Alternativos:**
+- Se o operador da companhia aérea tentar agendar um voo em uma aeronave que já está programada para manutenção, o sistema deve exibir uma mensagem de erro e impedir a programação do voo até que a manutenção seja concluída.
+- Se o operador tentar remover uma aeronave que já possui voos programados, o sistema deve exibir uma mensagem de aviso e permitir que o operador reagende os voos em outra aeronave antes de remover a aeronave da frota.
+
+Este caso de uso fornece uma visão geral das principais funcionalidades de um sistema de gestão de aeronaves, permitindo que o operador da companhia aérea gerencie eficazmente sua frota.
