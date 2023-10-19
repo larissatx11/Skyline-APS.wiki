@@ -118,7 +118,7 @@
 
 
 * ## Caso de Uso: Cadastrar novos comissários de bordo no sistema (Informal)
-   * O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados(como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
+   * O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados(como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. O novo funcionário recebe o status "aprovado" no banco de dados. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
 
 
 
