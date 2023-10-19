@@ -152,5 +152,3 @@
 **Fluxos Alternativos:**
 - Se o operador da companhia aérea tentar agendar um voo em uma aeronave que já está programada para manutenção, o sistema deve exibir uma mensagem de erro e impedir a programação do voo até que a manutenção seja concluída.
 - Se o operador tentar remover uma aeronave que já possui voos programados, o sistema deve exibir uma mensagem de aviso e permitir que o operador reagende os voos em outra aeronave antes de remover a aeronave da frota.
-
-Este caso de uso fornece uma visão geral das principais funcionalidades de um sistema de gestão de aeronaves, permitindo que o operador da companhia aérea gerencie eficazmente sua frota.
