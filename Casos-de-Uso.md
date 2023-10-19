@@ -154,7 +154,7 @@
  Este caso de uso descreve o processo de alocação de aeronaves para voos em uma companhia aérea. O sistema é utilizado pelo Gerente de Operações de Voo 
  para atribuir aeronaves a voos com base na disponibilidade, capacidade e outros critérios operacionais.
 
-** Fluxo Básico **
+**Fluxo Básico**
 1. O Gerente de Operações de Voo acessa o sistema de alocação de aeronaves.
 2. O sistema exibe uma lista de voos agendados e aeronaves disponíveis.
 3. O Gerente de Operações de Voo seleciona um voo da lista.
