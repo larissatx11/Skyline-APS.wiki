@@ -55,8 +55,8 @@
             2.  Modificar a escala de trabalho existente, ajustando datas, horários, locais de trabalho, descanso e turnos, se necessário.
         + O Gerente de Operações confirma as alterações e o sistema valida as informações e atualiza a escala de trabalho da tripulação.
         + O sistema exibe uma confirmação de que a escala de trabalho foi criada ou modificada com sucesso.
-
-
+      + **Fluxos Alternativos:**
+        + Cancelar a criação ou modificação da escala de trabalho:
 
 
 
