@@ -1,5 +1,5 @@
 # Skyline
-![](https://github.com/larissatx11/Projeto-de-Software-APS/blob/main/3.png)
+![](https://github.com/larissatx11/Projeto-de-Software-APS/blob/main/CapaSkyline.png)
 
 Sistema de gerenciamento de uma empresa aérea
 ## Tabela de conteúdo
