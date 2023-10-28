@@ -10,9 +10,10 @@ O Skyline visa revolucionar o setor de aviação, oferecendo um sistema completo
    - Otimização da programação de voos com base na disponibilidade da frota.
 
 2. **Gestão de Passageiros:**
-   - Reservas de voos e check-in online para uma experiência tranquila.
-   - Rastreamento de passageiros para garantir a segurança e a eficiência dos embarques.
-   - Oferta de serviços personalizados com base no perfil do passageiro.
+   - Check-in de passageiros.
+   - Emissão de cartões de embarque.
+   - Serviços de assistência ao passageiro.
+   - Controle de documentação e identificação
 
 3. **Gestão de Funcionários:**
    - Gerenciamento de escalas de trabalho e alocação de tripulações.
@@ -20,22 +21,21 @@ O Skyline visa revolucionar o setor de aviação, oferecendo um sistema completo
    - Monitoramento da conformidade regulatória e segurança operacional.
 
 4. **Gestão de Voos:**
+   - Agendamento de voos.
    - Planejamento eficiente de rotas e horários.
-   - Monitoramento em tempo real das condições meteorológicas e do tráfego aéreo.
-   - Controle de tráfego aéreo e comunicação em tempo real com as aeronaves.
+   - Alocação de aeronaves para voos.
+   - Monitoramento em tempo real dos voos.
+
+5. **Gestão de Bagagens:**
+   - Rastreamento de bagagens.
+   - Manuseio de bagagens extraviadas.
 
 **Benefícios para a Companhia Aérea:**
 
 - **Eficiência Operacional:** Redução de custos operacionais, otimização de recursos e programação inteligente de voos.
 - **Melhoria da Experiência do Passageiro:** Check-in fácil, embarque rápido e serviços personalizados.
-- **Segurança Aprimorada:** Monitoramento contínuo de aeronaves e passageiros para garantir a segurança em todas as etapas da jornada.
+- **Segurança Aprimorada:** Monitoramento contínuo de aeronaves para garantir a segurança em todas as etapas da jornada.
 - **Conformidade Regulatória:** Garantir que todas as operações estejam em conformidade com regulamentações e normas da aviação.
-
-**Benefícios para os Passageiros:**
-
-- **Conveniência:** Reservas online, check-in rápido e informações em tempo real sobre voos.
-- **Segurança:** Maior confiança nas operações da companhia aérea.
-- **Experiência Aprimorada:** Serviços personalizados e comunicação proativa em caso de perturbações na viagem.
 
 **Mercado-Alvo:**
 
