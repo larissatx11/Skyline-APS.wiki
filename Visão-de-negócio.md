@@ -1,6 +1,6 @@
 ## **Visão Geral do Projeto**
 
-O projeto visa revolucionar o setor de aviação, oferecendo um sistema completo e integrado para gerenciar todas as operações de uma companhia aérea, desde o planejamento de voos até a experiência do passageiro. Nossa visão é fornecer eficiência, segurança e satisfação do cliente incomparáveis, enquanto otimizamos a gestão de aeronaves, passageiros, funcionários e voos.
+O Skyline visa revolucionar o setor de aviação, oferecendo um sistema completo e integrado para gerenciar todas as operações de uma companhia aérea, desde o planejamento de voos até a experiência do passageiro. Nossa visão é fornecer eficiência, segurança e satisfação do cliente incomparáveis, enquanto otimizamos a gestão de aeronaves, passageiros, funcionários e voos.
 
 **Principais Componentes do Projeto:**
 
