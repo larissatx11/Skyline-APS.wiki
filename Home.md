@@ -1,7 +1,7 @@
 # Skyline
 ![](https://github.com/larissatx11/Projeto-de-Software-APS/blob/main/CapaSkyline.png)
 
-Sistema de gerenciamento de uma empresa aérea
+Nosso sistema de gerenciamento de empresas aéreas oferece controle total sobre operações aéreas, tripulação, aeronaves e passageiros, assegurando eficiência na programação de voos, manutenção de aeronaves, e satisfação do cliente com serviços de assistência, documentação e rastreamento de bagagens.
 ## Tabela de conteúdo
 
 + [Visão de negócio](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Vis%C3%A3o-de-neg%C3%B3cio)
