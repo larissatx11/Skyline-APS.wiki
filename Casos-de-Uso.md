@@ -1,19 +1,19 @@
  + # Casos de Uso Resumidos 
-   * ## Planejamento de Rotas
+   * ## CDU001 - Planejamento de Rotas
         Este caso de uso descreve como um controlador de tráfego aéreo utiliza o sistema de gerenciamento aéreo para planejar rotas de voo para aeronaves, garantindo a segurança e eficiência do tráfego aéreo.
 
-   * ## Cadastrar novos comissários de bordo no sistema
+   * ## CDU002 - Cadastrar novos comissários de bordo no sistema
         O departamento de Recursos Humanos coleta e organiza os dados dos novos funcionários e envia as informações para o sistema através de um formulário de cadastro. O sistema valida os dados enviados (como o CPF, por exemplo) e retorna uma mensagem confirmando o cadastro. O novo funcionário recebe o status "aprovado" no banco de dados. Caso algum dado inválido tenha sido enviado, o sistema emite uma mensagem informando o erro e solicitando o reenvio correto.
 
-   * ## Agendar manutenção de aeronave
+   * ## CDU003 - Agendar manutenção de aeronave
         A gerência de operações de voos acessa a seção de manutenção do sistema de gerenciamento de aeroporto e insere os dados da manutenção em um formulário. São inseridos dados como tipo de manutenção, data e hora, local da manutenção e equipe responsável. O botão Agendar é acionado e o sistema grava todas as informações do novo agendamento, que passa a ser exibido na lista de manutenções agendadas. Caso haja uma tentativa de agendar uma manutenção para uma aeronave que já está agendada para manutenção, o aplicativo exibirá uma mensagem de erro.
 
-   * ## Gerenciar o controle de qualidade de aeronaves
+   * ## CDU004 - Gerenciar o controle de qualidade de aeronaves
         O gerente de voos abre a seção de "Inspecionar aeronave" do sistema de gerenciamento do aeroporto. Após inspeção da aeronave pelos engenheiros e técnicos aéreos, ele insere o número de identificação da aeronave e os resultados da operação e clica no botão "Enviar". O aplicativo gera um relatório de controle de qualidade para a aeronave inspecionada. Esse relatório é enviado por e-mail para o departamento de manutenção.
 
 
  + # Casos de Uso Informais
-   * ## Agendamento de Voos 
+   * ## CDU005 - Agendamento de Voos 
 
       + O Gerente de Operações faz login no sistema.
       + 2. O sistema exibe uma visão geral dos voos programados e as aeronaves disponíveis.
@@ -24,7 +24,7 @@
       + O sistema verifica a disponibilidade de recursos e confirma o agendamento.
       + O Gerente de Operações recebe uma confirmação do sistema e comunica as informações relevantes às equipes de tripulação e manutenção.
 
-   * ## Adicionar Aeronaves
+   * ## CDU006 - Adicionar Aeronaves
 
       + O Gerente de Manutenção faz login no sistema de gerenciamento de empresas aéreas.
       + O sistema exibe uma lista de aeronaves existentes na frota da companhia aérea.
@@ -34,7 +34,7 @@
       + O Gerente de Manutenção confirma a adição da nova aeronave.
       + O sistema atualiza a frota de aeronaves e notifica as equipes de manutenção e operações sobre a nova adição.
 
-   * ## Alocação de Aeronaves para Voos
+   * ## CDU007 - Alocação de Aeronaves para Voos
 
       + O Gerente de Operações de Voo acessa o sistema de alocação de aeronaves.
       + O sistema exibe uma lista de voos agendados e aeronaves disponíveis.
@@ -44,7 +44,7 @@
       + O sistema registra a alocação da aeronave para o voo selecionado.
       + O sistema atualiza automaticamente a programação de manutenção da aeronave, se necessário.
 
-   * ## Manuseio de Bagagem Extraviada
+   * ## CDU008 - Manuseio de Bagagem Extraviada
 
       + O Agente de Atendimento do aeroporto inicia o processo de manuseio de bagagem extraviada.
       + O Agente de Atendimento registra os detalhes da bagagem, como número de identificação da bagagem, data e horário do voo, descrição da bagagem e informações do passageiro.
@@ -58,7 +58,7 @@
 
  + # Casos de Uso Completos 
 
-   + ### Emissão de Cartões de Embarque
+   + ### CDU009 - Emissão de Cartões de Embarque
         + **Ator Principal:** Agente de Atendimento
         + **Interessados e Interesses:**
           + Agente de Atendimento: deseja emitir cartões de embarque para passageiros.
@@ -76,7 +76,7 @@
           +  Se o passageiro não estiver registrado no voo ou houver problemas com a reserva, o sistema notifica o agente, que auxilia o passageiro a resolver o problema.
 
 
-   + ### Rastrear Bagagem
+   + ### CDU010 - Rastrear Bagagem
      + **Ator Principal:** Agente de Atendimento
      + **Interessados e Interesses:**
        + Agente de Atendimento: deseja rastrear a bagagem de um passageiro em nome do mesmo.
@@ -94,7 +94,7 @@
         +  Se as informações fornecidas forem inválidas ou a bagagem não estiver registrada no sistema, o sistema notifica o agente, que auxilia o passageiro a resolver o problema.
 
 
-    + ### Escala de Trabalho da Tripulação
+    + ### CDU011 - Escala de Trabalho da Tripulação
       + **Ator Principal:** Gerente de Operações
       + **Interessados e Interesses:**
         + Gerente de Operações: deseja criar e gerenciar escalas de trabalho eficientes para a tripulação, de forma segura e garantindo que as tripulações tenham os devidos descansos e revezamentos.
@@ -115,7 +115,7 @@
       + **Fluxos Alternativos:**
         +  Se a tripulação não estiver disponível devido a limites de horas de serviço ou regulamentações de descanso, o sistema notifica o Gerente de Operações, que deve fazer ajustes na programação.
 
-    + ### Check-in de Passageiros
+    + ### CDU012 - Check-in de Passageiros
 
       + **Ator Principal:** Atendente da Companhia Aérea
       + **Interessados e Interesses:**
@@ -137,8 +137,7 @@
         + O sistema gera o cartão de embarque e fornece ao Atendente de Aeroporto a documentação necessária para o passageiro.
         + O Atendente de Aeroporto entrega o cartão de embarque ao passageiro.
       + **Fluxos Alternativos:**
-        + Se o passageiro não conseguir concluir o check-in no balcão ou local de autoatendimento, o atendente da companhia aérea poderá ajudar a resolver qualquer problema, como problemas de documentação ou reservas.
-
+        + Se houver problemas com a reserva, como assento duplicado, o Atendente de Aeroporto resolve a situação com a ajuda do sistema e do passageiro.
 
 
 
