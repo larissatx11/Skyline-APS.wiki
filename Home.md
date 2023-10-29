@@ -14,7 +14,7 @@ Nosso sistema de gerenciamento de empresas aéreas oferece controle total sobre 
 
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Check-in.png)
 
-![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Adicionar%20aeronave.png)
+![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Rastrear%20bagagem.png)
 
 ## Equipe
 + Ana Carolina Martins Soares
