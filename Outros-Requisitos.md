@@ -28,8 +28,8 @@
 # Glossário
 | Histórico de Revisões | Termo              | Descrição                                       | Formato              | Relacionamento com Outros Termos | Valores Válidos | Regra de Validação |
 |------------------------|--------------------|-------------------------------------------------|----------------------|----------------------------------|-----------------|--------------------|
-| 1.0, 2023-10-25       | Tipo de Aeronave   | Um código alfanumérico que identifica o modelo específico de uma aeronave. | Texto (A-Z, a-z, 0-9) | Relacionado a "Aeronave"       | A320, B737, B787, A350, ... | Deve ser um código alfanumérico exclusivo. |
-| 1.1, 2023-10-27       | Número de Voo      | Um identificador alfanumérico único atribuído a um voo específico. | Texto (A-Z, a-z, 0-9) | -                                | AA123, DL456, UA789, ... | Deve ser único para cada voo. |
+| 1.0, 29/10/2023       | Tipo de Aeronave   | Um código alfanumérico que identifica o modelo específico de uma aeronave. | Texto (A-Z, a-z, 0-9) | Relacionado a "Aeronave"       | A320, B737, B787, A350, ... | Deve ser um código alfanumérico exclusivo. |
+| 1.1, 29/10/2023       | Número de Voo      | Um identificador alfanumérico único atribuído a um voo específico. | Texto (A-Z, a-z, 0-9) | -                                | AA123, DL456, UA789, ... | Deve ser único para cada voo. |
 
 # Regras de Domínio
 | Item                       | Histórico de Revisões  |  ID        | Regra                                                  | Mutabilidade              | Fonte
