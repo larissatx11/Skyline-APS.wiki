@@ -13,6 +13,7 @@ Nosso sistema de gerenciamento de empresas aéreas oferece controle total sobre 
 ## CDU006 - Adicionar Aeronaves
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Adicionar%20aeronave.png)
 
+## CDU010 - Rastrear Bagagem
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Check-in.png)
 
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Rastrear%20bagagem.png)
