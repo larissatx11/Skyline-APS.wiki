@@ -16,6 +16,7 @@ Nosso sistema de gerenciamento de empresas aéreas oferece controle total sobre 
 ## CDU010 - Rastrear Bagagem
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Check-in.png)
 
+## CDU012 - Check-in de Passageiros
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Rastrear%20bagagem.png)
 
 ## Equipe
