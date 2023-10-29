@@ -10,6 +10,7 @@ Nosso sistema de gerenciamento de empresas aéreas oferece controle total sobre 
     + [Lista de Riscos](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Lista-de-riscos)
     + [Casos de Uso](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Casos-de-Uso#casos-de-uso-completos)
 
+## CDU006 - Adicionar Aeronaves
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Adicionar%20aeronave.png)
 
 ![](https://github.com/larissatx11/Skyline-APS/blob/main/Skyline%20(1)/Check-in.png)
