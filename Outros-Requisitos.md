@@ -34,5 +34,5 @@
 # Regras de Domínio
 | Item                       | Histórico de Revisões  |  ID        | Regra                                                  | Mutabilidade              | Fonte
 |----------------------------|------------------------|------------|--------------------------------------------|-----------------------------------|-----------------------------------|
-| Lista de Regras            |1.1, 29/10/2023 |  R001 | O número do voo deve ser único para cada voo em uma companhia aérea. | Imutável | Regra geral do setor de companhias aéreas para evitar a duplicação de números de voos. |
-| Lista de Regras            |1.1, 29/10/2023 |  R002 | A manutenção de aeronaves deve ser realizada conforme as diretrizes e os cronogramas definidos pelo fabricante da aeronave e pelas autoridades reguladoras da aviação. | Variável (para se adaptar a mudanças regulatórias).| Normas e regulamentos da indústria de aviação.
+| Regra 1            |1.1, 29/10/2023 |  R001 | O número do voo deve ser único para cada voo em uma companhia aérea. | Imutável | Regra geral do setor de companhias aéreas para evitar a duplicação de números de voos. |
+| Regra 2            |1.1, 29/10/2023 |  R002 | A manutenção de aeronaves deve ser realizada conforme as diretrizes e os cronogramas definidos pelo fabricante da aeronave e pelas autoridades reguladoras da aviação. | Variável (para se adaptar a mudanças regulatórias).| Normas e regulamentos da indústria de aviação.
