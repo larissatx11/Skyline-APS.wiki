@@ -8,7 +8,7 @@ Nosso sistema de gerenciamento de empresas aéreas oferece controle total sobre 
     + [Glossário](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Gloss%C3%A1rio)
     + [Envolvidos](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Apresenta%C3%A7%C3%A3o)
     + [Lista de Riscos](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Lista-de-riscos)
-    + [Casos de Uso](https://github.com/larissatx11/Projeto-de-Software-APS/wiki/Casos-de-Uso#casos-de-uso-completos)
+    + [Casos de Uso](https://github.com/larissatx11/Skyline-APS/wiki/Casos-de-Uso)
 
 ## Telas
  +  CDU006 - Adicionar Aeronaves
