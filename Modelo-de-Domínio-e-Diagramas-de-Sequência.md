@@ -30,3 +30,18 @@
 ###  **Modelo de Domínio**
 
 ![image](https://github.com/larissatx11/Skyline-APS/assets/114710587/d82a8c0d-0b4b-497b-aae9-ed0c7eae0937)
+
+
+# Diagramas de Sequência
+
+### Emitir cartões de embarque
+![Diagrama de sequência - Emitir Cartões de Embarque](https://github.com/larissatx11/Skyline-APS/assets/121315384/63794295-3a34-4bb9-91f2-c32693aa0466)
+
+### Rastrear bagagem
+![Diagrama de Sequência - Rastrear bagagem](https://github.com/larissatx11/Skyline-APS/assets/121315384/5af9c472-3d88-496e-8aef-9e3c9c5da954)
+
+### Adicionar aeronave
+![Diagrama de Sequência - Adicionar Aeronaves](https://github.com/larissatx11/Skyline-APS/assets/121315384/e13acf35-3a43-4121-93c2-da144863705f)
+
+### Agendar manutenção de aeronave
+![Diagrama de Sequência - Agendar manutenção de aeronave](https://github.com/larissatx11/Skyline-APS/assets/121315384/f1bd9115-76ef-4c3b-bb99-846a6c3592c5)
