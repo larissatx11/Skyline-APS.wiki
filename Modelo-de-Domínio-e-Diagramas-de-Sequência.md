@@ -45,3 +45,6 @@
 
 ### Agendar manutenção de aeronave
 ![Diagrama de Sequência - Agendar manutenção de aeronave](https://github.com/larissatx11/Skyline-APS/assets/121315384/f1bd9115-76ef-4c3b-bb99-846a6c3592c5)
+
+# Diagramas de Comunicação
+
