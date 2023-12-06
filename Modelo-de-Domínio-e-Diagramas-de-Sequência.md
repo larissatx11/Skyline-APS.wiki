@@ -60,10 +60,10 @@
 ### Agendar manutenção de aeronave (se já tem agendamento existente)
 ![AgendarManutençãoDeAeronaveExistentePrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/cc262407-5ae8-4671-a54d-ba60a4d1d775)
 
-###Solicitação de Cartão de embarque 
+### Solicitação de Cartão de embarque 
 
-###Problema em Emitir o cartão de embarque
+### Problema em Emitir o cartão de embarque
 
-###Localizar bagagem
+### Localizar bagagem
 
-###bagagem não localizada
+### bagagem não localizada
