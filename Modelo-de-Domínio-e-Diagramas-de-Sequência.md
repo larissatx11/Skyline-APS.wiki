@@ -55,7 +55,7 @@
 ![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
 
 ### Localizar bagagem
-![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
+![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/blob/main/BagagemLocalizada.html)
 
 ### bagagem não localizada
 ![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
