@@ -48,6 +48,18 @@
 
 # Diagramas de Comunicação
 
+### Solicitação de Cartão de embarque 
+![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
+
+### Problema em Emitir o cartão de embarque
+![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
+
+### Localizar bagagem
+![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
+
+### bagagem não localizada
+![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
+
 ### Adicionar aeronave (se houver espaço e equipe)
 ![AdicionarAeronaveConfirmadaPrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/e79a2c3d-f860-431a-b2c8-df515c9721a4)
 
@@ -60,10 +72,4 @@
 ### Agendar manutenção de aeronave (se já tem agendamento existente)
 ![AgendarManutençãoDeAeronaveExistentePrint](https://github.com/larissatx11/Skyline-APS/assets/143460203/cc262407-5ae8-4671-a54d-ba60a4d1d775)
 
-### Solicitação de Cartão de embarque 
 
-### Problema em Emitir o cartão de embarque
-
-### Localizar bagagem
-
-### bagagem não localizada
